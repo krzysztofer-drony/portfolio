@@ -322,8 +322,8 @@
 
     <footer>
         &copy; 2026 KRZYSZTOFER DRONY GDAŃSK |
-        <a href="index.html">Start</a> |
-        <a href="polityka.html">Polityka prywatności</a>
+        <a href="index.html" id="foot-home">Start</a> |
+        <a href="polityka.html" id="foot-policy">Polityka prywatności</a>
     </footer>
 
     <script>
@@ -351,33 +351,134 @@
             'ql-2': { pl: '02. Przygotowanie obiektu', en: '02. Property prep' },
             'ql-3': { pl: '03. Od czego zależy wycena', en: '03. Pricing factors' },
             'ql-4': { pl: '04. Dron, FPV czy ziemia?', en: '04. Drone, FPV or ground?' },
+
+            // Artykuł 1
             'a1-tag': { pl: 'Prawo i bezpieczeństwo', en: 'Law & safety' },
             'a1-h2': { pl: 'Gdzie można latać dronem w Gdańsku i Trójmieście?', en: 'Where can you fly a drone in Gdańsk and Tricity?' },
             'a1-p1': {
                 pl: 'Przestrzeń powietrzna nad Trójmiastem jest bardzo zróżnicowana. Zanim dron wystartuje, trzeba zawsze sprawdzić aktualne ograniczenia – szczególnie w okolicach:',
                 en: 'The airspace over the Tricity is very diverse. Before takeoff, current restrictions always need to be checked – especially near:'
             },
+            'a1-l1': {
+                pl: '<strong>Lotniska im. Lecha Wałęsy (EPGD)</strong> – znaczna część Gdańska i okolic znajduje się w strefie kontrolowanej lotniska (CTR).',
+                en: '<strong>Gdańsk Lech Wałęsa Airport (EPGD)</strong> – a large part of Gdańsk and surrounding areas lies within the airport’s controlled airspace (CTR).'
+            },
+            'a1-l2': {
+                pl: '<strong>Portów, stoczni i obiektów infrastruktury</strong> – to obszary o podwyższonych zasadach bezpieczeństwa, które często wymagają dodatkowych zgłoszeń lub zgód.',
+                en: '<strong>Ports, shipyards, and critical infrastructure</strong> – areas with heightened security rules that often require additional notifications or clearances.'
+            },
+            'a1-l3': {
+                pl: '<strong>Rezerwatów przyrody i terenów chronionych</strong> – nad częścią pasów nadmorskich oraz lasów obowiązują ograniczenia chroniące przyrodę.',
+                en: '<strong>Nature reserves and protected areas</strong> – parts of the coastline and forests have flight restrictions in place to protect wildlife.'
+            },
+            'a1-l4': {
+                pl: '<strong>Gęstej zabudowy i ludzi</strong> – w centrum miasta oraz podczas wydarzeń kluczowe są bezpieczne odległości i odpowiednie uprawnienia.',
+                en: '<strong>Densely built-up areas and crowds</strong> – in the city center and near events, maintaining safe distances and holding proper certifications is essential.'
+            },
+            'a1-box': {
+                pl: '<strong>Dlaczego to ważne dla Ciebie jako klienta?</strong> Przed każdym zleceniem sprawdzam strefy (m.in. w aplikacji DroneTower) i wykonuję wymagane zgłoszenia lotów. Posiadam uprawnienia <strong>A1/A3 i A2</strong> oraz pełne <strong>ubezpieczenie OC</strong>, więc cały materiał powstaje legalnie i bezpiecznie.',
+                en: '<strong>Why does this matter to you as a client?</strong> Before every shoot, I check airspace zones (including via the DroneTower app) and submit all required flight notifications. I hold <strong>A1/A3 and A2</strong> pilot certificates and full <strong>liability insurance</strong>, so your footage is captured legally and safely.'
+            },
+
+            // Artykuł 2
             'a2-tag': { pl: 'Checklista dla klienta', en: 'Client checklist' },
             'a2-h2': { pl: 'Jak przygotować nieruchomość do zdjęć z drona?', en: 'How to prepare a property for drone photography?' },
+            'a2-p1': {
+                pl: 'Dobre przygotowanie domu, działki lub obiektu firmowego przed przylotem drona potrafi diametralnie poprawić efekt końcowy i skrócić czas nagrań. Oto krótka lista, którą warto odhaczyć:',
+                en: 'Preparing a house, plot, or commercial property before takeoff can dramatically improve the final result and speed up filming. Here is a quick checklist:'
+            },
+            'a2-l1': {
+                pl: '<strong>Posprzątaj podjazd i ogród</strong> – w miarę możliwości usuń samochody z kadru, schowaj kosze na śmieci, narzędzia, suszarki na pranie i luźne przedmioty na tarasie.',
+                en: '<strong>Clear the driveway and garden</strong> – if possible, move cars out of frame and tuck away trash bins, tools, laundry racks, and loose items on the terrace.'
+            },
+            'a2-l2': {
+                pl: '<strong>Zadbaj o zieleń i elewację</strong> – świeżo skoszona trawa oraz odsłonięte rolety (lub zapalone ciepłe światła o zmierzchu) wyglądają świetnie na ujęciach 4K.',
+                en: '<strong>Prep the greenery and facade</strong> – freshly mowed grass and open blinds (or warm lights turned on at dusk) look great in 4K footage.'
+            },
+            'a2-l3': {
+                pl: '<strong>Zwróć uwagę na porę dnia</strong> – najładniejsze światło to tzw. złota godzina rano lub przed zachodem słońca. W samo południe cienie są ostre, a niebo bywa wyblakłe.',
+                en: '<strong>Mind the time of day</strong> – the best light comes during golden hour in the morning or before sunset. Midday sun creates harsh shadows and washed-out skies.'
+            },
+            'a2-l4': {
+                pl: '<strong>Wskaż najważniejsze atuty lokalizacji</strong> – daj znać, czy w kadrze warto pokazać bliskość lasu, morza, obwodnicy albo innych charakterystycznych punktów w okolicy.',
+                en: '<strong>Highlight key location perks</strong> – let me know if the shots should showcase nearby forests, the sea, ring road access, or other local landmarks.'
+            },
+
+            // Artykuł 3
             'a3-tag': { pl: 'Planowanie budżetu', en: 'Budget planning' },
             'a3-h2': { pl: 'Od czego zależy wycena filmu z drona?', en: 'What affects the price of a drone video?' },
+            'a3-p1': {
+                pl: 'Każdy projekt wyceniam indywidualnie, ponieważ inne potrzeby ma właściciel małej działki, a inne firma zamawiająca spot reklamowy do kampanii w social mediach. Na ostateczną cenę wpływają przede wszystkim:',
+                en: 'Every project is quoted individually, as the needs of a small plot owner differ from a company ordering an ad campaign for social media. The final price depends mainly on:'
+            },
+            'a3-l1': {
+                pl: '<strong>Zakres i format materiałów</strong> – czy potrzebujesz samych surowych nagrań, gotowego montażu poziomego (YouTube, strona WWW), czy pionowych rolek (Reels, Shorts, TikTok) z koloryzacją i muzyką.',
+                en: '<strong>Scope and format</strong> – whether you need raw footage only, a finished horizontal edit (YouTube, website), or vertical Reels/Shorts/TikToks with color grading and music.'
+            },
+            'a3-l2': {
+                pl: '<strong>Rodzaj sprzętu i ujęć</strong> – klasyczny dron z powietrza, płynne ujęcia FPV, a może również stabilizowane ujęcia z ziemi i nagrania dźwięku?',
+                en: '<strong>Equipment and shot types</strong> – standard aerial drone, smooth FPV fly-throughs, or stabilized ground shots and wireless audio recording?'
+            },
+            'a3-l3': {
+                pl: '<strong>Lokalizacja i formalności</strong> – dojazd poza Trójmiasto oraz ewentualne dodatkowe zgody w bardziej wymagających strefach lotniczych.',
+                en: '<strong>Location and permits</strong> – travel outside the Tricity area and any extra authorizations required in more complex airspace zones.'
+            },
+            'a3-l4': {
+                pl: '<strong>Czas realizacji</strong> – standardowo gotowe materiały dostarczam w ciągu od jednego do kilku dni po nagraniach.',
+                en: '<strong>Turnaround time</strong> – finished deliverables are typically ready within one to a few days after the shoot.'
+            },
+
+            // Artykuł 4
             'a4-tag': { pl: 'Wiedza w pigułce', en: 'Quick overview' },
             'a4-h2': { pl: 'Dron klasyczny, FPV czy ujęcia z ziemi – co wybrać?', en: 'Standard drone, FPV, or ground shots – what to choose?' },
+            'a4-p1': {
+                pl: 'Dobry film reklamowy to połączenie różnych perspektyw. W zależności od celu możesz zdecydować się na jeden styl albo połączyć je w jednej produkcji:',
+                en: 'A strong promotional video blends different perspectives. Depending on your goal, you can pick one style or combine them into a single production:'
+            },
+            'a4-l1': {
+                pl: '<strong>Dron klasyczny (DJI Air 3S)</strong> – idealny do szerokich, majestatycznych ujęć pokazujących bryłę budynku, dach, działkę, okolicę i dojazd.',
+                en: '<strong>Standard drone (DJI Air 3S)</strong> – ideal for wide, sweeping shots showcasing building shape, roof, plot layout, surroundings, and access roads.'
+            },
+            'a4-l2': {
+                pl: '<strong>Dron FPV (DJI Avata 2)</strong> – płynne, kinowe przeloty blisko obiektów lub między elementami infrastruktury, które świetnie przyciągają uwagę w pierwszych sekundach rolki na Instagramie czy TikToku.',
+                en: '<strong>FPV drone (DJI Avata 2)</strong> – smooth, cinematic fly-throughs close to objects or structures that grab attention in the opening seconds of an Instagram Reel or TikTok.'
+            },
+            'a4-l3': {
+                pl: '<strong>Ujęcia z ziemi (Sony ZV-E10 II + RS 4 Mini)</strong> – detale wnętrz, proces pracy firmy, ludzie oraz czysty dźwięk z bezprzewodowego systemu DJI Mic 2S.',
+                en: '<strong>Ground footage (Sony ZV-E10 II + RS 4 Mini)</strong> – interior details, workflow, people, and crisp audio captured with the DJI Mic 2S wireless system.'
+            },
+            'a4-box': {
+                pl: 'Najlepsze efekty sprzedażowe daje połączenie ujęć z powietrza i z ziemi w jednym, spójnym montażu – widz od razu poznaje zarówno skalę miejsca, jak i jego klimat z bliska.',
+                en: 'The best sales results come from combining aerial and ground footage in one cohesive edit – viewers immediately see both the scale of the location and its atmosphere up close.'
+            },
+
+            // CTA & Stopka
             'cta-h2': { pl: 'PLANUJESZ NAGRANIA W GDAŃSKU LUB OKOLICACH?', en: 'PLANNING A SHOOT IN GDAŃSK OR SURROUNDINGS?' },
             'cta-p': {
                 pl: 'Opisz krótko swój projekt – sprawdzę strefy lotnicze i wrócę z konkretną wyceną w ciągu 24 godzin.',
                 en: 'Briefly describe your project – I will check the airspace and get back with a quote within 24 hours.'
             },
             'cta-btn-quote': { pl: 'WYCEŃ PROJEKT', en: 'GET A QUOTE' },
-            'cta-btn-home': { pl: 'WRÓĆ NA STRONĘ GŁÓWNĄ', en: 'BACK TO HOME' }
+            'cta-btn-home': { pl: 'WRÓĆ NA STRONĘ GŁÓWNĄ', en: 'BACK TO HOME' },
+            'foot-home': { pl: 'Start', en: 'Home' },
+            'foot-policy': { pl: 'Polityka prywatności', en: 'Privacy Policy' },
+
+            // Cookies
+            'cookie-text': {
+                pl: 'Ta strona używa plików cookies, aby ułatwić Ci korzystanie z naszych usług.',
+                en: 'This website uses cookies to improve your browsing experience.'
+            },
+            'cookie-link': { pl: 'Dowiedz się więcej', en: 'Learn more' },
+            'cookie-btn': { pl: 'Rozumiem', en: 'Got it' }
         };
 
         function changeLanguage(lang) {
+            document.documentElement.lang = lang;
             document.getElementById('lang-en').classList.toggle('active', lang === 'en');
             document.getElementById('lang-pl').classList.toggle('active', lang === 'pl');
             Object.keys(translations).forEach(id => {
                 const el = document.getElementById(id);
-                if (el) el.innerText = translations[id][lang];
+                if (el) el.innerHTML = translations[id][lang];
             });
             document.querySelectorAll('.nav-link').forEach(link => {
                 link.innerText = link.getAttribute(`data-lang-${lang}`);
@@ -388,9 +489,9 @@
     </script>
 
     <div id="cookie-banner" style="position: fixed; bottom: 0; left: 0; width: 100%; background: #222; color: #fff; padding: 15px; text-align: center; font-size: 14px; z-index: 1000; font-family: sans-serif; box-shadow: 0 -2px 10px rgba(0,0,0,0.3); display: block;">
-        Ta strona używa plików cookies, aby ułatwić Ci korzystanie z naszych usług.
-        <a href="polityka.html" style="color: #3498db; text-decoration: underline; margin-left: 5px;">Dowiedz się więcej</a>
-        <button onclick="acceptCookies()" style="margin-left: 15px; padding: 8px 20px; background: #3498db; border: none; color: white; cursor: pointer; border-radius: 4px; font-weight: bold;">Rozumiem</button>
+        <span id="cookie-text">Ta strona używa plików cookies, aby ułatwić Ci korzystanie z naszych usług.</span>
+        <a href="polityka.html" id="cookie-link" style="color: #3498db; text-decoration: underline; margin-left: 5px;">Dowiedz się więcej</a>
+        <button onclick="acceptCookies()" id="cookie-btn" style="margin-left: 15px; padding: 8px 20px; background: #3498db; border: none; color: white; cursor: pointer; border-radius: 4px; font-weight: bold;">Rozumiem</button>
     </div>
 
     <script>
