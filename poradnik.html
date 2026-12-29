@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <link rel="icon" type="image/png" href="https://krzysztofer-drony.pl/logo.png">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2X7RQRTV8B"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-2X7RQRTV8B');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poradnik i przepisy dronowe – Gdańsk i Trójmiasto | Krzysztofer Air Shots</title>
+    <meta name="description" content="Gdzie można latać dronem w Gdańsku? Jak przygotować nieruchomość do zdjęć z powietrza i od czego zależy wycena? Praktyczny poradnik dla firm i klientów.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --bg-color: #08031a;
+            --nav-bg: #050110;
+            --text-main: #ffffff;
+            --text-accent: #00ffff;
+            --neon-pink: #ff00ff;
+            --font-logo: 'Orbitron', sans-serif;
+            --font-main: 'Rajdhani', sans-serif;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: var(--font-main);
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+            line-height: 1.65;
+        }
+
+        /* --- NAWIGACJA --- */
+        nav {
+            position: fixed; top: 0; width: 100%; background: var(--nav-bg);
+            height: 120px; display: flex; align-items: center; z-index: 1000;
+            border-bottom: 1px solid #1a1a3a;
+        }
+        .nav-container {
+            max-width: 1200px; margin: auto; display: flex; justify-content: space-between;
+            align-items: center; padding: 0 20px; width: 100%; position: relative;
+        }
+        .nav-links { display: flex; gap: 30px; align-items: center; }
+        .nav-link {
+            color: var(--text-main); text-decoration: none; font-family: var(--font-logo);
+            font-size: 13px; transition: 0.3s; text-transform: uppercase; letter-spacing: 1px;
+        }
+        .nav-link:hover, .nav-link.active-page {
+            color: var(--neon-pink); text-shadow: 0 0 10px var(--neon-pink);
+        }
+        .logo-img { max-height: 100px; filter: drop-shadow(0 0 5px rgba(255, 0, 255, 0.3)); }
+
+        .menu-toggle { display: none; font-size: 24px; color: var(--text-accent); cursor: pointer; }
+        .lang-switch {
+            font-family: var(--font-logo); font-size: 13px; color: var(--text-main);
+            cursor: pointer; margin-left: 20px; letter-spacing: 1px;
+        }
+        .lang-switch span { transition: 0.3s; opacity: 0.5; }
+        .lang-switch span.active {
+            color: var(--text-accent); opacity: 1; text-shadow: 0 0 8px var(--text-accent);
+        }
+
+        /* --- NAGŁÓWEK PORADNIKA --- */
+        .guide-header {
+            padding: 170px 20px 60px;
+            text-align: center;
+            background: radial-gradient(circle at top, rgba(255, 0, 255, 0.14), transparent 65%);
+            border-bottom: 1px solid #1a1a3a;
+        }
+        .guide-header h1 {
+            font-family: var(--font-logo);
+            font-size: clamp(1.7rem, 4.5vw, 2.7rem);
+            color: var(--text-main);
+            text-shadow: 0 0 15px rgba(255, 0, 255, 0.6);
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+        .guide-header p {
+            color: var(--text-accent);
+            font-size: clamp(1rem, 2.5vw, 1.25rem);
+            max-width: 750px;
+            margin: 0 auto 30px;
+        }
+        .quick-links {
+            display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;
+            max-width: 900px; margin: 0 auto;
+        }
+        .quick-links a {
+            color: #fff; text-decoration: none; font-family: var(--font-logo);
+            font-size: 11px; padding: 10px 18px; border: 1px solid #1a1a3a;
+            background: rgba(10, 5, 30, 0.7); transition: 0.3s; letter-spacing: 1px;
+        }
+        .quick-links a:hover {
+            border-color: var(--text-accent); color: var(--text-accent);
+            box-shadow: 0 0 12px rgba(0, 255, 255, 0.25);
+        }
+
+        /* --- ARTYKUŁY --- */
+        .container { max-width: 950px; margin: auto; padding: 60px 20px; }
+        .article-card {
+            background: #050110;
+            border: 1px solid #1a1a3a;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 0 25px rgba(0, 255, 255, 0.05);
+            scroll-margin-top: 140px;
+        }
+        .article-tag {
+            display: inline-block;
+            font-family: var(--font-logo);
+            font-size: 10px;
+            color: var(--text-accent);
+            border: 1px solid var(--text-accent);
+            padding: 4px 10px;
+            margin-bottom: 15px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+        .article-card h2 {
+            font-family: var(--font-logo);
+            font-size: clamp(1.2rem, 3vw, 1.65rem);
+            color: var(--neon-pink);
+            margin-bottom: 20px;
+            line-height: 1.3;
+        }
+        .article-card p {
+            color: #d0d0f0;
+            font-size: 1.12rem;
+            margin-bottom: 16px;
+        }
+        .article-card ul {
+            margin: 15px 0 20px 22px;
+            color: #d0d0f0;
+            font-size: 1.1rem;
+        }
+        .article-card li {
+            margin-bottom: 10px;
+        }
+        .article-card li strong {
+            color: var(--text-accent);
+        }
+        .highlight-box {
+            border-left: 4px solid var(--neon-pink);
+            background: rgba(255, 0, 255, 0.06);
+            padding: 16px 20px;
+            margin-top: 20px;
+            color: #f0e6ff;
+            font-size: 1.05rem;
+        }
+
+        /* --- CTA NA DOLE --- */
+        .cta-box {
+            text-align: center;
+            background: #050110;
+            border: 1px solid var(--text-accent);
+            padding: 45px 25px;
+            margin-top: 20px;
+            box-shadow: 0 0 25px rgba(0, 255, 255, 0.1);
+        }
+        .cta-box h2 {
+            font-family: var(--font-logo);
+            color: var(--text-main);
+            margin-bottom: 15px;
+            font-size: clamp(1.2rem, 3vw, 1.7rem);
+        }
+        .cta-box p {
+            color: #d0d0f0;
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+        }
+        .cta-btns {
+            display: flex; gap: 18px; justify-content: center; flex-wrap: wrap;
+        }
+        .btn-main {
+            background: var(--text-accent); color: #000; padding: 16px 36px;
+            text-decoration: none; font-family: var(--font-logo); font-size: 13px;
+            transition: 0.3s; box-shadow: 0 0 20px rgba(0, 255, 255, 0.45); font-weight: bold;
+        }
+        .btn-sec {
+            background: transparent; color: #fff; padding: 16px 28px;
+            text-decoration: none; font-family: var(--font-logo); font-size: 12px;
+            border: 1px solid #ffffff44; transition: 0.3s;
+        }
+        .btn-sec:hover {
+            border-color: var(--neon-pink); color: var(--neon-pink);
+        }
+
+        footer {
+            text-align: center; padding: 40px 20px; color: #444;
+            font-size: 10px; font-family: var(--font-logo);
+            border-top: 1px solid #1a1a3a;
+        }
+        footer a { color: #666; text-decoration: none; margin: 0 8px; }
+        footer a:hover { color: var(--text-accent); }
+
+        @media (max-width: 768px) {
+            nav { height: 80px; }
+            .logo-img { max-height: 60px; }
+            .nav-links {
+                display: none; flex-direction: column; position: fixed;
+                top: 0; left: 0; width: 100%; height: 100vh;
+                background: var(--nav-bg); justify-content: center;
+                z-index: 999; gap: 20px;
+            }
+            .nav-links.active { display: flex; }
+            .menu-toggle { display: block; z-index: 1001; }
+            .guide-header { padding: 120px 20px 45px; }
+            .article-card { padding: 25px 20px; scroll-margin-top: 100px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="menu-toggle" id="mobile-toggle"><i class="fas fa-bars"></i></div>
+            <div class="nav-links" id="nav-links-total">
+                <a href="index.html#home" class="nav-link" data-lang-pl="Start" data-lang-en="Home">Start</a>
+                <a href="index.html#omnie" class="nav-link" data-lang-pl="O mnie" data-lang-en="About">O mnie</a>
+                <a href="index.html#portfolio" class="nav-link" data-lang-pl="Portfolio" data-lang-en="Portfolio">Portfolio</a>
+                <a href="poradnik.html" class="nav-link active-page" data-lang-pl="Poradnik" data-lang-en="Guide">Poradnik</a>
+                <a href="index.html#kontakt" class="nav-link" data-lang-pl="Wycena" data-lang-en="Quote">Wycena</a>
+                <div class="lang-switch">
+                    <span id="lang-pl" class="active">PL</span> | <span id="lang-en">EN</span>
+                </div>
+            </div>
+            <a href="index.html"><img src="logo.png" alt="Logo Krzysztofer Air Shots" class="logo-img"></a>
+        </div>
+    </nav>
+
+    <header class="guide-header">
+        <h1 id="guide-h1">PORADNIK: DRONY, STREFY I PRODUKCJA VIDEO</h1>
+        <p id="guide-subtitle">Praktyczne wskazówki dla firm, agentów nieruchomości i klientów planujących zdjęcia lub film z powietrza w Gdańsku i Trójmieście.</p>
+        <div class="quick-links">
+            <a href="#strefy" id="ql-1">01. Strefy i przepisy</a>
+            <a href="#nieruchomosci" id="ql-2">02. Przygotowanie obiektu</a>
+            <a href="#wycena" id="ql-3">03. Od czego zależy wycena</a>
+            <a href="#rodzaje-ujec" id="ql-4">04. Dron, FPV czy ziemia?</a>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ARTYKUŁ 1 -->
+        <article id="strefy" class="article-card">
+            <span class="article-tag" id="a1-tag">Prawo i bezpieczeństwo</span>
+            <h2 id="a1-h2">Gdzie można latać dronem w Gdańsku i Trójmieście?</h2>
+            <p id="a1-p1">Przestrzeń powietrzna nad Trójmiastem jest bardzo zróżnicowana. Zanim dron wystartuje, trzeba zawsze sprawdzić aktualne ograniczenia – szczególnie w okolicach:</p>
+            <ul>
+                <li id="a1-l1"><strong>Lotniska im. Lecha Wałęsy (EPGD)</strong> – znaczna część Gdańska i okolic znajduje się w strefie kontrolowanej lotniska (CTR).</li>
+                <li id="a1-l2"><strong>Portów, stoczni i obiektów infrastruktury</strong> – to obszary o podwyższonych zasadach bezpieczeństwa, które często wymagają dodatkowych zgłoszeń lub zgód.</li>
+                <li id="a1-l3"><strong>Rezerwatów przyrody i terenów chronionych</strong> – nad częścią pasów nadmorskich oraz lasów obowiązują ograniczenia chroniące przyrodę.</li>
+                <li id="a1-l4"><strong>Gęstej zabudowy i ludzi</strong> – w centrum miasta oraz podczas wydarzeń kluczowe są bezpieczne odległości i odpowiednie uprawnienia.</li>
+            </ul>
+            <div class="highlight-box" id="a1-box">
+                <strong>Dlaczego to ważne dla Ciebie jako klienta?</strong> Przed każdym zleceniem sprawdzam strefy (m.in. w aplikacji DroneTower) i wykonuję wymagane zgłoszenia lotów. Posiadam uprawnienia <strong>A1/A3 i A2</strong> oraz pełne <strong>ubezpieczenie OC</strong>, więc cały materiał powstaje legalnie i bezpiecznie.
+            </div>
+        </article>
+
+        <!-- ARTYKUŁ 2 -->
+        <article id="nieruchomosci" class="article-card">
+            <span class="article-tag" id="a2-tag">Checklista dla klienta</span>
+            <h2 id="a2-h2">Jak przygotować nieruchomość do zdjęć z drona?</h2>
+            <p id="a2-p1">Dobre przygotowanie domu, działki lub obiektu firmowego przed przylotem drona potrafi diametralnie poprawić efekt końcowy i skrócić czas nagrań. Oto krótka lista, którą warto odhaczyć:</p>
+            <ul>
+                <li id="a2-l1"><strong>Posprzątaj podjazd i ogród</strong> – w miarę możliwości usuń samochody z kadru, schowaj kosze na śmieci, narzędzia, suszarki na pranie i luźne przedmioty na tarasie.</li>
+                <li id="a2-l2"><strong>Zadbaj o zieleń i elewację</strong> – świeżo skoszona trawa oraz odsłonięte rolety (lub zapalone ciepłe światła o zmierzchu) wyglądają świetnie na ujęciach 4K.</li>
+                <li id="a2-l3"><strong>Zwróć uwagę na porę dnia</strong> – najładniejsze światło to tzw. złota godzina rano lub przed zachodem słońca. W samo południe cienie są ostre, a niebo bywa wyblakłe.</li>
+                <li id="a2-l4"><strong>Wskaż najważniejsze atuty lokalizacji</strong> – daj znać, czy w kadrze warto pokazać bliskość lasu, morza, obwodnicy albo innych charakterystycznych punktów w okolicy.</li>
+            </ul>
+        </article>
+
+        <!-- ARTYKUŁ 3 -->
+        <article id="wycena" class="article-card">
+            <span class="article-tag" id="a3-tag">Planowanie budżetu</span>
+            <h2 id="a3-h2">Od czego zależy wycena filmu z drona?</h2>
+            <p id="a3-p1">Każdy projekt wyceniam indywidualnie, ponieważ inne potrzeby ma właściciel małej działki, a inne firma zamawiająca spot reklamowy do kampanii w social mediach. Na ostateczną cenę wpływają przede wszystkim:</p>
+            <ul>
+                <li id="a3-l1"><strong>Zakres i format materiałów</strong> – czy potrzebujesz samych surowych nagrań, gotowego montażu poziomego (YouTube, strona WWW), czy pionowych rolek (Reels, Shorts, TikTok) z koloryzacją i muzyką.</li>
+                <li id="a3-l2"><strong>Rodzaj sprzętu i ujęć</strong> – klasyczny dron z powietrza, płynne ujęcia FPV, a może również stabilizowane ujęcia z ziemi i nagrania dźwięku?</li>
+                <li id="a3-l3"><strong>Lokalizacja i formalności</strong> – dojazd poza Trójmiasto oraz ewentualne dodatkowe zgody w bardziej wymagających strefach lotniczych.</li>
+                <li id="a3-l4"><strong>Czas realizacji</strong> – standardowo gotowe materiały dostarczam w ciągu od jednego do kilku dni po nagraniach.</li>
+            </ul>
+        </article>
+
+        <!-- ARTYKUŁ 4 -->
+        <article id="rodzaje-ujec" class="article-card">
+            <span class="article-tag" id="a4-tag">Wiedza w pigułce</span>
+            <h2 id="a4-h2">Dron klasyczny, FPV czy ujęcia z ziemi – co wybrać?</h2>
+            <p id="a4-p1">Dobry film reklamowy to połączenie różnych perspektyw. W zależności od celu możesz zdecydować się na jeden styl albo połączyć je w jednej produkcji:</p>
+            <ul>
+                <li id="a4-l1"><strong>Dron klasyczny (DJI Air 3S)</strong> – idealny do szerokich, majestatycznych ujęć pokazujących bryłę budynku, dach, działkę, okolicę i dojazd.</li>
+                <li id="a4-l2"><strong>Dron FPV (DJI Avata 2)</strong> – płynne, kinowe przeloty blisko obiektów lub między elementami infrastruktury, które świetnie przyciągają uwagę w pierwszych sekundach rolki na Instagramie czy TikToku.</li>
+                <li id="a4-l3"><strong>Ujęcia z ziemi (Sony ZV-E10 II + RS 4 Mini)</strong> – detale wnętrz, proces pracy firmy, ludzie oraz czysty dźwięk z bezprzewodowego systemu DJI Mic 2S.</li>
+            </ul>
+            <div class="highlight-box" id="a4-box">
+                Najlepsze efekty sprzedażowe daje połączenie ujęć z powietrza i z ziemi w jednym, spójnym montażu – widz od razu poznaje zarówno skalę miejsca, jak i jego klimat z bliska.
+            </div>
+        </article>
+
+        <section class="cta-box">
+            <h2 id="cta-h2">PLANUJESZ NAGRANIA W GDAŃSKU LUB OKOLICACH?</h2>
+            <p id="cta-p">Opisz krótko swój projekt – sprawdzę strefy lotnicze i wrócę z konkretną wyceną w ciągu 24 godzin.</p>
+            <div class="cta-btns">
+                <a href="index.html#kontakt" class="btn-main" id="cta-btn-quote">WYCEŃ PROJEKT</a>
+                <a href="index.html" class="btn-sec" id="cta-btn-home">WRÓĆ NA STRONĘ GŁÓWNĄ</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        &copy; 2026 KRZYSZTOFER DRONY GDAŃSK |
+        <a href="index.html">Start</a> |
+        <a href="polityka.html">Polityka prywatności</a>
+    </footer>
+
+    <script>
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const navLinksTotal = document.getElementById('nav-links-total');
+        mobileToggle.addEventListener('click', () => {
+            navLinksTotal.classList.toggle('active');
+        });
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinksTotal.classList.remove('active');
+            });
+        });
+
+        const translations = {
+            'guide-h1': {
+                pl: 'PORADNIK: DRONY, STREFY I PRODUKCJA VIDEO',
+                en: 'GUIDE: DRONES, FLIGHT ZONES & VIDEO PRODUCTION'
+            },
+            'guide-subtitle': {
+                pl: 'Praktyczne wskazówki dla firm, agentów nieruchomości i klientów planujących zdjęcia lub film z powietrza w Gdańsku i Trójmieście.',
+                en: 'Practical tips for businesses, real estate agents, and clients planning aerial photos or video in Gdańsk and the Tricity area.'
+            },
+            'ql-1': { pl: '01. Strefy i przepisy', en: '01. Zones & rules' },
+            'ql-2': { pl: '02. Przygotowanie obiektu', en: '02. Property prep' },
+            'ql-3': { pl: '03. Od czego zależy wycena', en: '03. Pricing factors' },
+            'ql-4': { pl: '04. Dron, FPV czy ziemia?', en: '04. Drone, FPV or ground?' },
+            'a1-tag': { pl: 'Prawo i bezpieczeństwo', en: 'Law & safety' },
+            'a1-h2': { pl: 'Gdzie można latać dronem w Gdańsku i Trójmieście?', en: 'Where can you fly a drone in Gdańsk and Tricity?' },
+            'a1-p1': {
+                pl: 'Przestrzeń powietrzna nad Trójmiastem jest bardzo zróżnicowana. Zanim dron wystartuje, trzeba zawsze sprawdzić aktualne ograniczenia – szczególnie w okolicach:',
+                en: 'The airspace over the Tricity is very diverse. Before takeoff, current restrictions always need to be checked – especially near:'
+            },
+            'a2-tag': { pl: 'Checklista dla klienta', en: 'Client checklist' },
+            'a2-h2': { pl: 'Jak przygotować nieruchomość do zdjęć z drona?', en: 'How to prepare a property for drone photography?' },
+            'a3-tag': { pl: 'Planowanie budżetu', en: 'Budget planning' },
+            'a3-h2': { pl: 'Od czego zależy wycena filmu z drona?', en: 'What affects the price of a drone video?' },
+            'a4-tag': { pl: 'Wiedza w pigułce', en: 'Quick overview' },
+            'a4-h2': { pl: 'Dron klasyczny, FPV czy ujęcia z ziemi – co wybrać?', en: 'Standard drone, FPV, or ground shots – what to choose?' },
+            'cta-h2': { pl: 'PLANUJESZ NAGRANIA W GDAŃSKU LUB OKOLICACH?', en: 'PLANNING A SHOOT IN GDAŃSK OR SURROUNDINGS?' },
+            'cta-p': {
+                pl: 'Opisz krótko swój projekt – sprawdzę strefy lotnicze i wrócę z konkretną wyceną w ciągu 24 godzin.',
+                en: 'Briefly describe your project – I will check the airspace and get back with a quote within 24 hours.'
+            },
+            'cta-btn-quote': { pl: 'WYCEŃ PROJEKT', en: 'GET A QUOTE' },
+            'cta-btn-home': { pl: 'WRÓĆ NA STRONĘ GŁÓWNĄ', en: 'BACK TO HOME' }
+        };
+
+        function changeLanguage(lang) {
+            document.getElementById('lang-en').classList.toggle('active', lang === 'en');
+            document.getElementById('lang-pl').classList.toggle('active', lang === 'pl');
+            Object.keys(translations).forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.innerText = translations[id][lang];
+            });
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.innerText = link.getAttribute(`data-lang-${lang}`);
+            });
+        }
+        document.getElementById('lang-en').addEventListener('click', () => changeLanguage('en'));
+        document.getElementById('lang-pl').addEventListener('click', () => changeLanguage('pl'));
+    </script>
+
+    <div id="cookie-banner" style="position: fixed; bottom: 0; left: 0; width: 100%; background: #222; color: #fff; padding: 15px; text-align: center; font-size: 14px; z-index: 1000; font-family: sans-serif; box-shadow: 0 -2px 10px rgba(0,0,0,0.3); display: block;">
+        Ta strona używa plików cookies, aby ułatwić Ci korzystanie z naszych usług.
+        <a href="polityka.html" style="color: #3498db; text-decoration: underline; margin-left: 5px;">Dowiedz się więcej</a>
+        <button onclick="acceptCookies()" style="margin-left: 15px; padding: 8px 20px; background: #3498db; border: none; color: white; cursor: pointer; border-radius: 4px; font-weight: bold;">Rozumiem</button>
+    </div>
+
+    <script>
+        function acceptCookies() {
+            document.getElementById('cookie-banner').style.display = 'none';
+            localStorage.setItem('cookiesAccepted', 'true');
+        }
+        window.addEventListener('load', function() {
+            if (localStorage.getItem('cookiesAccepted') === 'true') {
+                document.getElementById('cookie-banner').style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
