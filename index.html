@@ -109,6 +109,22 @@
         .social-count { font-family: var(--font-logo); font-size: 1.8rem; color: var(--text-main); line-height: 1; }
         .social-label { font-family: var(--font-logo); font-size: 9px; color: #a0a0c0; margin-top: 5px; letter-spacing: 1px; text-transform: uppercase; }
 
+        /* --- FAQ --- */
+        .faq-list { max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+        .faq-item { background: #050110; border: 1px solid #1a1a3a; border-radius: 4px; overflow: hidden; transition: 0.3s; }
+        .faq-item.open { border-color: var(--text-accent); box-shadow: 0 0 18px rgba(0, 255, 255, 0.1); }
+        .faq-question {
+            width: 100%; background: transparent; border: none; color: var(--text-main);
+            padding: 20px 24px; text-align: left; font-family: var(--font-main);
+            font-size: 1.15rem; font-weight: 700; cursor: pointer;
+            display: flex; justify-content: space-between; align-items: center; gap: 15px;
+        }
+        .faq-question:hover { color: var(--text-accent); }
+        .faq-icon { color: var(--neon-pink); font-size: 1rem; transition: transform 0.3s; flex-shrink: 0; }
+        .faq-item.open .faq-icon { transform: rotate(45deg); color: var(--text-accent); }
+        .faq-answer { display: none; padding: 0 24px 20px; color: #d0d0f0; font-size: 1.05rem; line-height: 1.6; }
+        .faq-item.open .faq-answer { display: block; }
+
         /* --- KONTAKT --- */
         .contact-box { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; background: #050110; padding: 50px; border: 1px solid #1a1a3a; }
         .claim-box { color: var(--neon-pink); font-weight: bold; border-left: 4px solid var(--neon-pink); padding-left: 20px; margin: 25px 0; }
@@ -137,6 +153,13 @@
             filter: grayscale(80%) invert(92%) contrast(90%) hue-rotate(180deg);
         }
 
+        footer {
+            text-align: center; padding: 40px 20px; color: #444;
+            font-size: 10px; font-family: var(--font-logo);
+        }
+        footer a { color: #666; text-decoration: none; margin: 0 8px; }
+        footer a:hover { color: var(--text-accent); }
+
         @media (max-width: 768px) {
             nav { height: 80px; }
             .logo-img { max-height: 60px; }
@@ -156,6 +179,8 @@
             .yt-grid { grid-template-columns: 1fr; }
             .contact-box { grid-template-columns: 1fr; padding: 30px; }
             .map-wrapper { height: 300px; }
+            .faq-question { padding: 16px 18px; font-size: 1.05rem; }
+            .faq-answer { padding: 0 18px 16px; font-size: 1rem; }
             
             /* Reels mniejsze i zgrabniejsze na telefonie */
             .insta-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
@@ -179,7 +204,8 @@
                 <a href="#home" class="nav-link" data-lang-pl="Start" data-lang-en="Home">Start</a>
                 <a href="#omnie" class="nav-link" data-lang-pl="O mnie" data-lang-en="About">O mnie</a>
                 <a href="#portfolio" class="nav-link" data-lang-pl="Portfolio" data-lang-en="Portfolio">Portfolio</a>
-                <a href="#social" class="nav-link" data-lang-pl="Social" data-lang-en="Social">Social</a>
+                <a href="poradnik.html" class="nav-link" data-lang-pl="Poradnik" data-lang-en="Guide">Poradnik</a>
+                <a href="#faq" class="nav-link" data-lang-pl="FAQ" data-lang-en="FAQ">FAQ</a>
                 <a href="#kontakt" class="nav-link" data-lang-pl="Wycena" data-lang-en="Quote">Wycena</a>
                 <div class="lang-switch">
                     <span id="lang-pl" class="active">PL</span> | <span id="lang-en">EN</span>
@@ -267,6 +293,91 @@
         </div>
     </section>
 
+    <section id="faq" class="section-padding container">
+        <h2 id="faq-h2">PYTANIA I ODPOWIEDZI (FAQ)</h2>
+        <div class="faq-list">
+            <div class="faq-item">
+                <button type="button" class="faq-question">
+                    <span id="faq-q1">Gdzie realizujesz nagrania?</span>
+                    <i class="fas fa-plus faq-icon"></i>
+                </button>
+                <div class="faq-answer" id="faq-a1">
+                    Głównie w Gdańsku oraz w całym Trójmieście i okolicach. Jeśli projekt wymaga dojazdu w inne miejsce, zawsze ustalamy to z góry na etapie wyceny.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="faq-question">
+                    <span id="faq-q2">Czy masz uprawnienia i ubezpieczenie OC?</span>
+                    <i class="fas fa-plus faq-icon"></i>
+                </button>
+                <div class="faq-answer" id="faq-a2">
+                    Tak. Posiadam wymagane uprawnienia operatora drona oraz pełne ubezpieczenie OC, dzięki czemu zlecenie jest realizowane bezpiecznie, legalnie i zgodnie z obowiązującymi przepisami.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="faq-question">
+                    <span id="faq-q3">Jakie materiały otrzymam po zakończeniu zlecenia?</span>
+                    <i class="fas fa-plus faq-icon"></i>
+                </button>
+                <div class="faq-answer" id="faq-a3">
+                    Możesz otrzymać gotowe, zmontowane materiały w formacie poziomym (np. na stronę WWW, YouTube, reklamy), pionowym (Reels/Shorts/TikTok) lub surowe nagrania do własnego montażu. W razie potrzeby częścią projektu mogą być również zdjęcia z powietrza.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="faq-question">
+                    <span id="faq-q4">Czy realizujesz też ujęcia z ziemi i FPV?</span>
+                    <i class="fas fa-plus faq-icon"></i>
+                </button>
+                <div class="faq-answer" id="faq-a4">
+                    Tak. Poza klasycznymi ujęciami z powietrza wykonuję również płynne, kinowe ujęcia FPV oraz stabilizowane ujęcia z ziemi, co pozwala połączyć różne perspektywy w jednym spójnym materiale.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="faq-question">
+                    <span id="faq-q5">Co jeśli w dniu nagrań będzie zła pogoda?</span>
+                    <i class="fas fa-plus faq-icon"></i>
+                </button>
+                <div class="faq-answer" id="faq-a5">
+                    Bezpieczeństwo i jakość obrazu są najważniejsze. Przy silnym wietrze, deszczu czy słabej widoczności po prostu przekładamy termin zdjęć na najbliższy dogodny dzień, bez dodatkowych opłat za zmianę pogody.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="faq-question">
+                    <span id="faq-q6">Ile trwa realizacja projektu?</span>
+                    <i class="fas fa-plus faq-icon"></i>
+                </button>
+                <div class="faq-answer" id="faq-a6">
+                    Sam dzień zdjęciowy to zazwyczaj od kilkudziesięciu minut do kilku godzin (w zależności od skali obiektu i liczby ujęć). Czas realizacji po nagraniach to od jednego do kilku dni.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="faq-question">
+                    <span id="faq-q7">Czy muszę samodzielnie załatwiać zgody na loty?</span>
+                    <i class="fas fa-plus faq-icon"></i>
+                </button>
+                <div class="faq-answer" id="faq-a7">
+                    W większości standardowych lokalizacji ogarniam kwestie związane z planowaniem i zgłoszeniem lotu sam. Jeśli obiekt znajduje się w szczególnej strefie lub na terenie zamkniętym, podpowiadam, jakie zgody są potrzebne i jak sprawnie to zorganizować.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="faq-question">
+                    <span id="faq-q8">Jakim sprzętem realizujesz nagrania?</span>
+                    <i class="fas fa-plus faq-icon"></i>
+                </button>
+                <div class="faq-answer" id="faq-a8">
+                    Pracuję na sprawdzonym zestawie do ujęć z powietrza i z ziemi: dronach DJI Air 3S oraz DJI Avata 2 (płynne, kinowe ujęcia FPV). Ujęcia naziemne realizuję aparatem Sony ZV-E10 II na gimbalu DJI RS 4 Mini z jasnymi obiektywami Tamron 17–70 mm f/2.8 oraz Tamron 70–180 mm f/2.8, a czysty dźwięk zapewnia bezprzewodowy system DJI Mic 2S.
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section id="kontakt" class="section-padding container">
         <div class="contact-box">
             <div class="contact-info">
@@ -275,7 +386,10 @@
                 <div class="claim-box" id="contact-claim">
                     Mam uprawnienia i pełne ubezpieczenie OC. Dostarczam materiały gotowe do wykorzystania w reklamie i social mediach.
                 </div>
-                <p style="margin-top: 25px; font-size: 0.9rem; opacity: 0.8;" id="contact-response"><i class="fas fa-clock"></i> Odpowiadam w ciągu 24 godzin.</p>
+                <p style="margin-top: 15px; font-size: 0.95rem;" id="contact-guide-link">
+                    Zastanawiasz się nad strefami lub przygotowaniem obiektu? <a href="poradnik.html" style="color: var(--text-accent); text-decoration: underline;">Zobacz poradnik</a>.
+                </p>
+                <p style="margin-top: 20px; font-size: 0.9rem; opacity: 0.8;" id="contact-response"><i class="fas fa-clock"></i> Odpowiadam w ciągu 24 godzin.</p>
             </div>
             <div id="form-container">
                 <form id="contact-form" action="https://formspree.io/f/xrejqvvw" method="POST">
@@ -295,8 +409,10 @@
         </div>
     </section>
 
-    <footer style="text-align: center; padding: 40px; color: #444; font-size: 10px; font-family: var(--font-logo);">
-        &copy; 2026 KRZYSZTOFER DRONY GDAŃSK
+    <footer>
+        &copy; 2026 KRZYSZTOFER DRONY GDAŃSK |
+        <a href="poradnik.html">Poradnik</a> |
+        <a href="polityka.html">Polityka prywatności</a>
     </footer>
 
     <script>
@@ -315,6 +431,14 @@
             });
         });
 
+        // Rozwijanie pytań FAQ
+        document.querySelectorAll('.faq-question').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const item = btn.parentElement;
+                item.classList.toggle('open');
+            });
+        });
+
         const translations = {
             'hero-h1': { pl: 'MATERIAŁY VIDEO, KTÓRE SPRZEDAJĄ NIERUCHOMOŚCI I USŁUGI', en: 'VIDEO CONTENT THAT SELLS PROPERTIES & SERVICES' },
             'hero-p': { pl: 'GDAŃSK I OKOLICE', en: 'GDANSK & SURROUNDINGS' },
@@ -327,6 +451,23 @@
             'portfolio-h2': { pl: 'PORTFOLIO REELS', en: 'REELS PORTFOLIO' },
             'yt-h2': { pl: 'REKLAMY I PRODUKCJE YOUTUBE', en: 'ADS & YOUTUBE PRODUCTIONS' },
             'social-h2': { pl: 'SOCIAL MEDIA', en: 'SOCIAL MEDIA' },
+            'faq-h2': { pl: 'PYTANIA I ODPOWIEDZI (FAQ)', en: 'FREQUENTLY ASKED QUESTIONS (FAQ)' },
+            'faq-q1': { pl: 'Gdzie realizujesz nagrania?', en: 'Where do you film?' },
+            'faq-a1': { pl: 'Głównie w Gdańsku oraz w całym Trójmieście i okolicach. Jeśli projekt wymaga dojazdu w inne miejsce, zawsze ustalamy to z góry na etapie wyceny.', en: 'Mainly in Gdańsk, the wider Tricity area, and surroundings. Longer travel can always be arranged in advance when quoting the project.' },
+            'faq-q2': { pl: 'Czy masz uprawnienia i ubezpieczenie OC?', en: 'Are you licensed and insured?' },
+            'faq-a2': { pl: 'Tak. Posiadam wymagane uprawnienia operatora drona oraz pełne ubezpieczenie OC, dzięki czemu zlecenie jest realizowane bezpiecznie, legalnie i zgodnie z obowiązującymi przepisami.', en: 'Yes. I hold the required drone pilot qualifications and full liability insurance, so your shoot is carried out safely, legally, and in line with regulations.' },
+            'faq-q3': { pl: 'Jakie materiały otrzymam po zakończeniu zlecenia?', en: 'What deliverables will I receive?' },
+            'faq-a3': { pl: 'Możesz otrzymać gotowe, zmontowane materiały w formacie poziomym (np. na stronę WWW, YouTube, reklamy), pionowym (Reels/Shorts/TikTok) lub surowe nagrania do własnego montażu. W razie potrzeby częścią projektu mogą być również zdjęcia z powietrza.', en: 'You can receive edited, ready-to-publish videos in horizontal format (for websites, YouTube, ads), vertical format (Reels/Shorts/TikTok), or raw footage for your own editing. Aerial photos can also be included if part of the project.' },
+            'faq-q4': { pl: 'Czy realizujesz też ujęcia z ziemi i FPV?', en: 'Do you also shoot ground and FPV footage?' },
+            'faq-a4': { pl: 'Tak. Poza klasycznymi ujęciami z powietrza wykonuję również płynne, kinowe ujęcia FPV oraz stabilizowane ujęcia z ziemi, co pozwala połączyć różne perspektywy w jednym spójnym materiale.', en: 'Yes. Alongside aerial shots, I also capture smooth cinematic FPV footage and stabilized ground shots to combine different perspectives into one cohesive video.' },
+            'faq-q5': { pl: 'Co jeśli w dniu nagrań będzie zła pogoda?', en: 'What if the weather is bad on the shoot day?' },
+            'faq-a5': { pl: 'Bezpieczeństwo i jakość obrazu są najważniejsze. Przy silnym wietrze, deszczu czy słabej widoczności po prostu przekładamy termin zdjęć na najbliższy dogodny dzień, bez dodatkowych opłat za zmianę pogody.', en: 'Safety and image quality come first. In strong wind, rain, or poor visibility, we simply reschedule for the next suitable weather window at no extra rescheduling fee.' },
+            'faq-q6': { pl: 'Ile trwa realizacja projektu?', en: 'How long does a project take?' },
+            'faq-a6': { pl: 'Sam dzień zdjęciowy to zazwyczaj od kilkudziesięciu minut do kilku godzin (w zależności od skali obiektu i liczby ujęć). Czas realizacji po nagraniach to od jednego do kilku dni.', en: 'The shoot itself usually takes anywhere from under an hour to a few hours depending on the location and shot list. Turnaround time after filming ranges from one to a few days.' },
+            'faq-q7': { pl: 'Czy muszę samodzielnie załatwiać zgody na loty?', en: 'Do I need to arrange flight permissions myself?' },
+            'faq-a7': { pl: 'W większości standardowych lokalizacji ogarniam kwestie związane z planowaniem i zgłoszeniem lotu sam. Jeśli obiekt znajduje się w szczególnej strefie lub na terenie zamkniętym, podpowiadam, jakie zgody są potrzebne i jak sprawnie to zorganizować.', en: 'For most standard locations, I handle flight planning and notifications myself. If a location sits in a restricted zone or on private/closed premises, I let you know what permissions are needed and how to handle them smoothly.' },
+            'faq-q8': { pl: 'Jakim sprzętem realizujesz nagrania?', en: 'What equipment do you use?' },
+            'faq-a8': { pl: 'Pracuję na sprawdzonym zestawie do ujęć z powietrza i z ziemi: dronach DJI Air 3S oraz DJI Avata 2 (płynne, kinowe ujęcia FPV). Ujęcia naziemne realizuję aparatem Sony ZV-E10 II na gimbalu DJI RS 4 Mini z jasnymi obiektywami Tamron 17–70 mm f/2.8 oraz Tamron 70–180 mm f/2.8, a czysty dźwięk zapewnia bezprzewodowy system DJI Mic 2S.', en: 'I film with a reliable aerial and ground setup: DJI Air 3S and DJI Avata 2 (for smooth, cinematic FPV shots). Ground footage is captured on a Sony ZV-E10 II mounted on a DJI RS 4 Mini gimbal with Tamron 17–70mm f/2.8 and Tamron 70–180mm f/2.8 lenses, paired with a DJI Mic 2S wireless audio system.' },
             'contact-h2': { pl: 'WYCENA PROJEKTU', en: 'GET A QUOTE' },
             'contact-desc': { pl: 'Działam lokalnie, a każdy projekt planuję pod finalny montaż już na etapie nagrań.', en: 'Local expertise, filming with the final edit in mind.' },
             'contact-claim': { pl: 'Mam uprawnienia i pełne ubezpieczenie OC. Dostarczam materiały gotowe do wykorzystania w reklamie i social mediach.', en: 'Licensed and fully insured. Delivering content ready for immediate use in advertising and social media.' },
